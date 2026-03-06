@@ -1,0 +1,18 @@
+# ROS2 build files
+build/
+install/
+log/
+
+# Python
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# Linux
+*.swp
+*.swo
+
+# Environment files
+.env
